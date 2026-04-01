@@ -1,0 +1,93 @@
+/* Card base da sessão */
+.item {
+  position: relative;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 14px;
+  border: 1px solid #e5e7eb;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  overflow: hidden;
+}
+
+/* Barra lateral para identidade visual do card */
+.item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 4px;
+  height: 100%;
+  background: #111827;
+}
+
+/* Feedback visual ao passar o mouse */
+.item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Estado de sessão concluída */
+.item.completed {
+  background: #f3f4f6;
+}
+
+/* Altera cor da barra lateral quando concluído */
+.item.completed::before {
+  background: #16a34a;
+}
+
+/* Texto principal da sessão */
+.item-info {
+  font-size: 14px;
+  color: #111827;
+  font-weight: 500;
+}
+
+/* Aparência visual para sessão concluída */
+.item.completed .item-info {
+  color: #6b7280;
+  text-decoration: line-through;
+}
+
+/* Container dos botões de ação */
+.item-actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* Estilo base dos botões */
+.item-actions button {
+  flex: 1;
+  height: 34px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+/* Botão principal (ação de concluir) */
+.btn-complete {
+  background: #111827;
+  color: #ffffff;
+}
+
+.btn-complete:hover {
+  background: #1f2937;
+}
+
+/* Botão secundário (remoção) */
+.btn-delete {
+  background: transparent;
+  border: 1px solid #e5e7eb;
+  color: #dc2626;
+}
+
+.btn-delete:hover {
+  background: #fee2e2;
+}

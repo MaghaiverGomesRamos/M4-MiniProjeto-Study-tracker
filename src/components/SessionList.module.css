@@ -1,0 +1,22 @@
+.list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* grid 2 colunas */
+  gap: 16px;
+  padding: 16px;
+  max-width: 900px; /* limite de largura para centralizar conteúdo */
+}
+
+/* mensagem vazia elegante */
+.empty {
+  padding: 20px;
+  text-align: center;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* responsividade */
+@media (max-width: 768px) {
+  .list {
+    grid-template-columns: 1fr; /* 1 coluna no mobile */
+  }
+}
