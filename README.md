@@ -46,7 +46,7 @@ Foi implementada uma confirmação antes da exclusão (confirm()), para evitar r
 
 🌐 Deploy
 
-(Adicionar link do Vercel aqui)
+(https://m4-mini-projeto-study-tracker.vercel.app/)
 
 📄 PRD
 
